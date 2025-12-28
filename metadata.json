@@ -1,0 +1,9 @@
+{
+  "name": "Gratech Super Brain",
+  "description": "A next-generation AI Operating System featuring advanced reasoning, multimodal creation, and real-time voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
